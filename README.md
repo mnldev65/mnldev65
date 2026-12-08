@@ -135,18 +135,6 @@
 </p>
 
 <hr>
-<<<<<<< HEAD
-=======
-
-<h2 align="center">📊 GitHub Analytics</h2>
-
-<p align="center">
-  <i>Tracking my progress, contributions and coding journey.</i>
-</p>
-
-
-<hr>
->>>>>>> dbb3349 (tentando ajustar o git analytics)
 
 <h2 align="center">📊 GitHub Analytics</h2>
 
@@ -171,10 +159,6 @@
 </p>
 
 <hr>
-<<<<<<< HEAD
-=======
-
->>>>>>> dbb3349 (tentando ajustar o git analytics)
 
 <h3 align="center">🔥 Contribution Streak</h3>
 
