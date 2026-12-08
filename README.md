@@ -29,26 +29,27 @@
 <br>
 
 
-<h2>Tech Stack</h2>
+<h2 align="center">🛠️ Tech Stack</h2>
 
-<h3>Front-end</h3>
+<h3 align="center">Front-end</h3>
 
-<p>
+<p align="center">
   <img src="https://skillicons.dev/icons?i=html,css,js" alt="HTML, CSS e JavaScript">
 </p>
 
-<h3>Back-end & Database</h3>
+<h3 align="center">Back-end & Database</h3>
 
-<p>
-  <img src="https://skillicons.dev/icons?i=py,java,mysql" alt="Python , Java e MySQL">
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,java,mysql" alt="Python, Java e MySQL">
 </p>
 
-<h3>Tools & Design</h3>
+<h3 align="center">Tools & Design</h3>
 
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,figma" alt="Git, GitHub e Figma"> 
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,figma" alt="Git, GitHub e Figma">
 </p>
-<br>
+
+<hr>
 
 
 <h1 align="center">Projetos em Destaque</h1>
@@ -58,76 +59,69 @@
 </p>
 <br>
 
-<table width="100%">
+<table width="100%" align="center">
   <tr>
-    <td width="50%" valign="top" align="center">
-      <table width="100%" bgcolor="#142A38" style="border-radius: 8px; overflow: hidden;">
-        <tr>
-          <td align="center" bgcolor="#D6283D" style="border-top-left-radius: 8px; border-top-right-radius: 8px;">
-            <br>
-            <strong>
-              <font color="#AFC4CC">PROJETO BANCO</font>
-            </strong>
-            <br><br>
-          </td>
-        </tr>
-        <tr>
-          <td align="center" bgcolor="#142A38" style="border-bottom-left-radius: 8px; border-bottom-right-radius: 8px;">
-            <br>
-            <h3>Banco Digital</h3>
-            <p>
-              Aplicativo mobile de banco digital com autenticação
-              de usuários, criação de contas e navegação entre telas.
-            </p>
-            <br>
-            <p>
-              <img src="https://img.shields.io/badge/Flutter-0B1118?style=flat&logo=flutter&logoColor=AFC4CC">
-              <img src="https://img.shields.io/badge/Dart-0B1118?style=flat&logo=dart&logoColor=AFC4CC">
-              <img src="https://img.shields.io/badge/Firebase-0B1118?style=flat&logo=firebase&logoColor=AFC4CC">
-            </p>
-            <br>
-            <a href="https://github.com/mnldev65/Banco_Digital">
-              <img src="https://img.shields.io/badge/VIEW_REPOSITORY-1E5367?style=for-the-badge&logo=github&logoColor=AFC4CC">
-            </a>
-            <br><br>
-          </td>
-        </tr>
-      </table>
+    <td align="center" bgcolor="#D6283D">
+      <br>
+      <strong><font color="#FFFFFF">PROJETO BANCO</font></strong>
+      <br><br>
     </td>
-    <td width="50%" valign="top" align="center">
-      <table width="100%" bgcolor="#142A38" style="border-radius: 8px; overflow: hidden;">
-        <tr>
-          <td align="center" bgcolor="#D6283D" style="border-top-left-radius: 8px; border-top-right-radius: 8px;">
-            <br>
-            <strong>
-              <font color="#AFC4CC">PROJETO ELETRISWIFT</font>
-            </strong>
-            <br><br>
-          </td>
-        </tr>
-        <tr>
-          <td align="center" bgcolor="#142A38" style="border-bottom-left-radius: 8px; border-bottom-right-radius: 8px;">
-            <br>
-            <h3>ElectriSwift</h3>
-            <p>
-              Simulador de consumo e economia de energia residencial,
-              com experiências adaptadas para Desktop e Mobile.
-            </p>
-            <br>
-            <p>
-              <img src="https://img.shields.io/badge/HTML5-0B1118?style=flat&logo=html5&logoColor=AFC4CC">
-              <img src="https://img.shields.io/badge/CSS3-0B1118?style=flat&logo=css3&logoColor=AFC4CC">
-              <img src="https://img.shields.io/badge/JavaScript-0B1118?style=flat&logo=javascript&logoColor=AFC4CC">
-              <img src="https://img.shields.io/badge/Chart.js-0B1118?style=flat&logo=chartdotjs&logoColor=AFC4CC">
-            </p>
-            <br>
-            <a href="https://github.com/mnldev65/ElectriSwift">
-              <img src="https://img.shields.io/badge/VIEW_REPOSITORY-1E5367?style=for-the-badge&logo=github&logoColor=AFC4CC">
-            </a>
-            <br><br>
-          </td>
-        </tr>
-      </table>
+  </tr>
+  <tr>
+    <td align="center" bgcolor="#142A38">
+      <br>
+      <h3><font color="#AFC4CC">Banco Digital</font></h3>
+      <p>
+        Aplicativo mobile de banco digital com autenticação
+        de usuários, criação de contas e navegação entre telas.
+      </p>
+      <br>
+      <p>
+        <img src="https://img.shields.io/badge/Flutter-0B1118?style=flat&logo=flutter&logoColor=AFC4CC" alt="Flutter">
+        <img src="https://img.shields.io/badge/Dart-0B1118?style=flat&logo=dart&logoColor=AFC4CC" alt="Dart">
+        <img src="https://img.shields.io/badge/Firebase-0B1118?style=flat&logo=firebase&logoColor=AFC4CC" alt="Firebase">
+      </p>
+      <br>
+      <a href="https://github.com/mnldev65/Banco_Digital">
+        <img src="https://img.shields.io/badge/VIEW_REPOSITORY-1E5367?style=for-the-badge&logo=github&logoColor=AFC4CC" alt="Ver repositório">
+      </a>
+      <br><br>
+    </td>
+  </tr>
+</table>
+
+<br>
+
+<br>
+
+<table width="100%" align="center">
+  <tr>
+    <td align="center" bgcolor="#D6283D">
+      <br>
+      <strong><font color="#FFFFFF">PROJETO ELECTRISWIFT</font></strong>
+      <br><br>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" bgcolor="#142A38">
+      <br>
+      <h3><font color="#AFC4CC">ElectriSwift</font></h3>
+      <p>
+        Simulador de consumo e economia de energia residencial,
+        com experiências adaptadas para Desktop e Mobile.
+      </p>
+      <br>
+      <p>
+        <img src="https://img.shields.io/badge/HTML5-0B1118?style=flat&logo=html5&logoColor=AFC4CC" alt="HTML5">
+        <img src="https://img.shields.io/badge/CSS3-0B1118?style=flat&logo=css3&logoColor=AFC4CC" alt="CSS3">
+        <img src="https://img.shields.io/badge/JavaScript-0B1118?style=flat&logo=javascript&logoColor=AFC4CC" alt="JavaScript">
+        <img src="https://img.shields.io/badge/Chart.js-0B1118?style=flat&logo=chartdotjs&logoColor=AFC4CC" alt="Chart.js">
+      </p>
+      <br>
+      <a href="https://github.com/mnldev65/ElectriSwift">
+        <img src="https://img.shields.io/badge/VIEW_REPOSITORY-1E5367?style=for-the-badge&logo=github&logoColor=AFC4CC" alt="Ver repositório">
+      </a>
+      <br><br>
     </td>
   </tr>
 </table>
@@ -136,11 +130,11 @@
 
 <p align="center">
   <a href="https://github.com/mnldev65?tab=repositories">
-    <img src="https://img.shields.io/badge/EXPLORE_MORE_PROJECTS-142A38?style=for-the-badge&logo=github&logoColor=AFC4CC">
+    <img src="https://img.shields.io/badge/EXPLORE_MORE_PROJECTS-142A38?style=for-the-badge&logo=github&logoColor=AFC4CC" alt="Explorar projetos">
   </a>
 </p>
 
----
+<hr>
 
 <h2 align="center">📊 GitHub Analytics</h2>
 
@@ -150,18 +144,21 @@
 
 <p align="center">
   <img
-    src="https://github-readme-stats.vercel.app/api?username=mnldev65&show_icons=true&hide_border=true&bg_color=0B1118&title_color=AFC4CC&text_color=AFC4CC&icon_color=D6283D"
-    height="180"
+    src="./profile/stats.svg"
     alt="GitHub Stats"
-  />
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=mnldev65&layout=compact&hide_border=true&bg_color=0B1118&title_color=AFC4CC&text_color=AFC4CC"
-    height="180"
-    alt="Top Languages"
-  />
+    width="100%"
+  >
 </p>
 
----
+<p align="center">
+  <img
+    src="./profile/top-langs.svg"
+    alt="Top Languages"
+    width="100%"
+  >
+</p>
+
+<hr>
 
 <h3 align="center">🔥 Contribution Streak</h3>
 
